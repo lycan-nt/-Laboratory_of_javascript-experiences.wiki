@@ -25,5 +25,9 @@ apply some security by encrypting passwords.</td> </tr>
 <tr><td><a href='https://github.com/lycan-nt/-Laboratory_of_javascript-experiences/tree/master/Responsive_Navigation'>Responsive_Navigation</a><td>   <td>Menu created with the intention of practicing responsiveness, switching between the desktop and mobile versions using concepts like @media query and animating the toggle menu a little.</td> </tr>
 
 <tr><td><a href='https://github.com/lycan-nt/-Laboratory_of_javascript-experiences/tree/master/simple_banking_system'>simple_banking_system</a><td>   <td>A simple bank system where it is possible to consult the customer, consult the account balance, add and remove money.</td> </tr>
+
+<tr><td><a href='https://github.com/lycan-nt/-Laboratory_of_javascript-experiences/tree/master/ChatApp'>ChatApp</a><td>   <td>A project creating with html / css / javascript and socket.io, With these technologies I developed a 
+simple chat where it is possible to connect, enter your name and chat with other users, the chat shows 
+who connected or disconnected</td> </tr>
 </table>
 
